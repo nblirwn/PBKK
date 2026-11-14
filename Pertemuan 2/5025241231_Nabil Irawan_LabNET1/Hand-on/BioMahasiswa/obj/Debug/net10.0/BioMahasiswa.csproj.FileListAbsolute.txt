@@ -1,0 +1,14 @@
+/mnt/c/Users/USER/Downloads/PBKK/p2/Hand-on/BioMahasiswa/bin/Debug/net10.0/BioMahasiswa
+/mnt/c/Users/USER/Downloads/PBKK/p2/Hand-on/BioMahasiswa/bin/Debug/net10.0/BioMahasiswa.deps.json
+/mnt/c/Users/USER/Downloads/PBKK/p2/Hand-on/BioMahasiswa/bin/Debug/net10.0/BioMahasiswa.runtimeconfig.json
+/mnt/c/Users/USER/Downloads/PBKK/p2/Hand-on/BioMahasiswa/bin/Debug/net10.0/BioMahasiswa.dll
+/mnt/c/Users/USER/Downloads/PBKK/p2/Hand-on/BioMahasiswa/bin/Debug/net10.0/BioMahasiswa.pdb
+/mnt/c/Users/USER/Downloads/PBKK/p2/Hand-on/BioMahasiswa/obj/Debug/net10.0/BioMahasiswa.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/c/Users/USER/Downloads/PBKK/p2/Hand-on/BioMahasiswa/obj/Debug/net10.0/BioMahasiswa.AssemblyInfoInputs.cache
+/mnt/c/Users/USER/Downloads/PBKK/p2/Hand-on/BioMahasiswa/obj/Debug/net10.0/BioMahasiswa.AssemblyInfo.cs
+/mnt/c/Users/USER/Downloads/PBKK/p2/Hand-on/BioMahasiswa/obj/Debug/net10.0/BioMahasiswa.csproj.CoreCompileInputs.cache
+/mnt/c/Users/USER/Downloads/PBKK/p2/Hand-on/BioMahasiswa/obj/Debug/net10.0/BioMahasiswa.dll
+/mnt/c/Users/USER/Downloads/PBKK/p2/Hand-on/BioMahasiswa/obj/Debug/net10.0/refint/BioMahasiswa.dll
+/mnt/c/Users/USER/Downloads/PBKK/p2/Hand-on/BioMahasiswa/obj/Debug/net10.0/BioMahasiswa.pdb
+/mnt/c/Users/USER/Downloads/PBKK/p2/Hand-on/BioMahasiswa/obj/Debug/net10.0/BioMahasiswa.genruntimeconfig.cache
+/mnt/c/Users/USER/Downloads/PBKK/p2/Hand-on/BioMahasiswa/obj/Debug/net10.0/ref/BioMahasiswa.dll
