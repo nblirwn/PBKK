@@ -1,4 +1,4 @@
-# Hands-on Pertemuan 5
+# Hands-on Pertemuan 6
 
 Aplikasi WPF StudentManager dengan MVVM dan SQL Server
 
