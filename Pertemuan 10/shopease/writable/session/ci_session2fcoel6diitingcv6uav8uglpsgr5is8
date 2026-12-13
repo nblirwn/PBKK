@@ -1,0 +1,1 @@
+__ci_last_regenerate|i:1797160856;_ci_previous_url|s:30:"http://localhost:8084/register";registered_users|a:1:{s:14:"nabil@test.com";a:2:{s:4:"name";s:5:"Nabil";s:8:"password";s:60:"$2y$10$ze35PpMyf694B5bb1S//u.1HkAgr5gI2DcPUIPhaA/opivuaKJuy6";}}current_user|a:2:{s:4:"name";s:5:"Nabil";s:5:"email";s:14:"nabil@test.com";}

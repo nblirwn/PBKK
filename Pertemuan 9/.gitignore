@@ -1,0 +1,17 @@
+# Dependency composer, dihasilkan ulang lewat composer install
+vendor/
+
+# Core framework, tersedia dari composer
+system/
+
+# Cache dan log runtime
+writable/cache/*
+writable/logs/*
+!writable/cache/index.html
+!writable/logs/index.html
+
+# File OS dan editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

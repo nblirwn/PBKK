@@ -1,0 +1,241 @@
+:root {
+    --gc-ink: #1c232b;
+    --gc-muted: #64707c;
+    --gc-line: #e3e6ea;
+    --gc-surface: #ffffff;
+    --gc-bg: #f5f6f7;
+    --gc-accent: #1f5c45;
+    --gc-accent-dark: #174735;
+    --gc-accent-soft: #eaf2ee;
+}
+
+body {
+    background: var(--gc-bg);
+    color: var(--gc-ink);
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.gc-nav {
+    background: var(--gc-surface);
+    border-bottom: 1px solid var(--gc-line);
+}
+
+.gc-brand {
+    font-weight: 700;
+    letter-spacing: .04em;
+    color: var(--gc-ink);
+}
+
+.gc-brand span {
+    color: var(--gc-accent);
+}
+
+.gc-nav .nav-link {
+    color: var(--gc-muted);
+    font-size: .92rem;
+    padding: .35rem .9rem;
+}
+
+.gc-nav .nav-link:hover,
+.gc-nav .nav-link.active {
+    color: var(--gc-ink);
+}
+
+.gc-nav .nav-link.active {
+    border-bottom: 2px solid var(--gc-accent);
+}
+
+.gc-page-head {
+    padding: 2.4rem 0 1.6rem;
+}
+
+.gc-page-head h1 {
+    font-size: 1.7rem;
+    font-weight: 700;
+    letter-spacing: -.01em;
+    margin-bottom: .35rem;
+}
+
+.gc-page-head p {
+    color: var(--gc-muted);
+    margin-bottom: 0;
+}
+
+.gc-intro {
+    background: var(--gc-accent);
+    color: #fff;
+    padding: 3.2rem 0;
+}
+
+.gc-intro h1 {
+    font-size: 1.85rem;
+    font-weight: 700;
+    max-width: 34rem;
+}
+
+.gc-intro p {
+    color: rgba(255, 255, 255, .78);
+    max-width: 32rem;
+}
+
+.gc-intro .btn {
+    background: #fff;
+    border-color: #fff;
+    color: var(--gc-accent-dark);
+    font-weight: 600;
+}
+
+.gc-intro .btn:hover {
+    background: var(--gc-accent-soft);
+    border-color: var(--gc-accent-soft);
+}
+
+.gc-card {
+    background: var(--gc-surface);
+    border: 1px solid var(--gc-line);
+    border-radius: 10px;
+}
+
+.gc-card .card-title {
+    font-size: 1.02rem;
+    font-weight: 600;
+}
+
+.gc-stat {
+    border-top: 2px solid var(--gc-line);
+    padding-top: .9rem;
+}
+
+.gc-stat .value {
+    font-size: 1.9rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.gc-stat .label {
+    color: var(--gc-muted);
+    font-size: .85rem;
+}
+
+.venue-card {
+    height: 100%;
+}
+
+.venue-card .card-title {
+    margin-bottom: .3rem;
+}
+
+.venue-card .meta {
+    color: var(--gc-muted);
+    font-size: .85rem;
+}
+
+.venue-card .price {
+    font-weight: 600;
+}
+
+.gc-cat-link {
+    color: var(--gc-muted);
+    text-decoration: none;
+    border: 1px solid var(--gc-line);
+    background: var(--gc-surface);
+    border-radius: 999px;
+    padding: .3rem .95rem;
+    font-size: .88rem;
+    display: inline-block;
+}
+
+.gc-cat-link:hover,
+.gc-cat-link.on {
+    color: var(--gc-accent-dark);
+    border-color: var(--gc-accent);
+    background: var(--gc-accent-soft);
+}
+
+.gc-cat-link small {
+    color: var(--gc-muted);
+}
+
+.gc-table {
+    font-size: .92rem;
+}
+
+.gc-table thead th {
+    color: var(--gc-muted);
+    font-size: .78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    border-bottom: 1px solid var(--gc-line);
+}
+
+.btn-accent {
+    background: var(--gc-accent);
+    border-color: var(--gc-accent);
+    color: #fff;
+}
+
+.btn-accent:hover {
+    background: var(--gc-accent-dark);
+    border-color: var(--gc-accent-dark);
+    color: #fff;
+}
+
+.btn-ghost {
+    border: 1px solid var(--gc-line);
+    background: var(--gc-surface);
+    color: var(--gc-ink);
+}
+
+.btn-ghost:hover {
+    border-color: var(--gc-accent);
+    color: var(--gc-accent-dark);
+}
+
+.form-control,
+.form-select {
+    border-color: var(--gc-line);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--gc-accent);
+    box-shadow: 0 0 0 .2rem rgba(31, 92, 69, .12);
+}
+
+.gc-auth {
+    max-width: 26rem;
+    margin: 3.2rem auto;
+}
+
+.gc-auth .card-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.gc-footer {
+    background: var(--gc-surface);
+    border-top: 1px solid var(--gc-line);
+    color: var(--gc-muted);
+    font-size: .85rem;
+}
+
+.gc-spec th {
+    color: var(--gc-muted);
+    font-weight: 500;
+    width: 10rem;
+}
+
+.gc-welcome dt {
+    color: var(--gc-muted);
+    font-size: .85rem;
+}
+
+.gc-welcome dd {
+    margin-bottom: .6rem;
+}
+
+.gc-folder small {
+    color: var(--gc-muted);
+    display: block;
+}

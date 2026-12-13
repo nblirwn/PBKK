@@ -1,0 +1,17 @@
+# Dependency composer, dihasilkan ulang lewat composer install
+shopease/vendor/
+
+# Core framework, tersedia dari composer
+shopease/system/
+
+# Cache dan log runtime
+shopease/writable/cache/*
+shopease/writable/logs/*
+!shopease/writable/cache/index.html
+!shopease/writable/logs/index.html
+
+# File OS dan editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,130 @@
+.sidebar {
+    background: #1d242c !important;
+    background-image: none !important;
+}
+
+.sidebar .sidebar-brand {
+    height: 4.2rem;
+    font-weight: 700;
+    letter-spacing: .04em;
+}
+
+.sidebar .sidebar-brand span {
+    color: #7fb8a3;
+}
+
+.sidebar .sidebar-heading {
+    color: rgba(255, 255, 255, .35);
+    font-size: .68rem;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+}
+
+.sidebar .nav-item .nav-link {
+    color: rgba(255, 255, 255, .62);
+    padding: .8rem 1.2rem;
+}
+
+.sidebar .nav-item .nav-link i {
+    color: rgba(255, 255, 255, .35);
+}
+
+.sidebar .nav-item .nav-link:hover {
+    color: #fff;
+}
+
+.sidebar .nav-item.active .nav-link {
+    color: #fff;
+    font-weight: 600;
+    border-left: 3px solid #7fb8a3;
+    padding-left: calc(1.2rem - 3px);
+}
+
+.sidebar .nav-item.active .nav-link i {
+    color: #7fb8a3;
+}
+
+.topbar {
+    height: 4.2rem;
+}
+
+.card {
+    border: 1px solid #e3e6ea;
+    border-radius: 10px;
+}
+
+.card.shadow {
+    box-shadow: 0 1px 2px rgba(28, 35, 43, .06) !important;
+}
+
+.border-left-primary,
+.border-left-success,
+.border-left-info,
+.border-left-warning {
+    border-left: 3px solid #d9dee3 !important;
+}
+
+.text-primary {
+    color: #1c232b !important;
+}
+
+.stat-card .value {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #1c232b;
+}
+
+.stat-card .label {
+    color: #64707c;
+    font-size: .78rem;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+}
+
+.table {
+    font-size: .9rem;
+}
+
+.table thead th {
+    color: #64707c;
+    font-size: .74rem;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    font-weight: 600;
+    border-bottom: 1px solid #e3e6ea;
+}
+
+.btn-success,
+.btn-success:hover {
+    background: #1f5c45;
+    border-color: #1f5c45;
+    color: #fff;
+}
+
+.btn-success:hover {
+    background: #174735;
+}
+
+.btn-outline-success,
+.btn-outline-success:hover {
+    color: #1f5c45;
+    border-color: #1f5c45;
+}
+
+.btn-outline-success.active,
+.btn-outline-success:hover {
+    background: #eaf2ee;
+}
+
+.text-gray-800 {
+    color: #1c232b !important;
+}
+
+@media print {
+    .sidebar,
+    .topbar,
+    footer.sticky-footer,
+    .btn {
+        display: none !important;
+    }
+}
